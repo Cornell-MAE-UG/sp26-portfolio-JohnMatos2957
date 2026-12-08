@@ -29,8 +29,8 @@ Below is an R-1234yf state table for the various states in the refrigerating pro
 | 2 | 13.02 | 50 | superheated | 395.95 | - | - |
 | 3 | 13.02 | 50 | 0 | 269.85 | - | - |
 | 4 | 3.73 | 5 | 0.3959 | 269.85 | - | - |
-_____________________________________________________
 
+---
 
 The following was done to find the R-1234yf mass-flow, compressor-power, COP, condenser-heat-rejection, and compressor-inlet-volume-flow:
 
@@ -59,6 +59,7 @@ $\dot{V_1} = \dot{m}v_1 = (0.0674\ \frac{kg}{s})(0.0482\ \frac{m^3}{kg})(3600\ \
 | Condenser heat rejection (kW) | 8.29 | 8.479 |
 | Compressor inlet volume flow (m^3/h) | 10.19 | 11.695 |
 | Compressor pressure ratio | 3.64 | 3.491 |
-_____________________________________________________
+
+---
 
 In order to convert the system from using R-134a to R-1234yf, it is necessary to change the components of the system, mainly the expansion valve and the compressor. Even though temperatures remained constant, a different refrigerant has a different saturation pressure at the same temperature. Therefore, the expansion valve must be designed in order to handle these different pressures to obtain the desired output. Furthermore, the new system has a 33.97% increase in mass flux compared to the original, so the compressor and evaporator must also be adjusted in order to account for this larger amount of refrigerant cycling through them. The inlet volume ratio of the compressor must be 14.77% larger in order to maintain the same cooling capacity as required by the problem.
