@@ -1,0 +1,25 @@
+---
+layout: project
+title: MAE 2210 Refrigerant Project
+description: Replacing R-134a with R-1234yf
+technologies: [None]
+image: /assets/images/MacadamiaCracker.jpg
+---
+
+The objective of this problem was to modify an existing refrigerant system which used refrigerant R-134a to use R-1234yf instead. The new system must have the same cooling capacity and the same evaporator and condenser saturation temperatures as the original.
+
+The original cooling capacity of the system was 6.50 kW, and the saturation temperatures for the evaporator and condenser were 5 C and 50 C respectively.
+
+I began by calculating the new saturation pressures at the same temperatures, which would define the operating pressures for the evaporator and condenser:
+
+$E = mc^2$
+
+Based on these dimensions, I stated that the nutcracker would be a bit long for daily use, as it is in total over 8 inches long. The arms of the nutcracker would be around 2 inches apart based on my design, so it is possible for someone to use this with just one hand, but two might be necessary for people with a weaker grip. A different system with more mechanical advantage would be optimal for daily use.
+
+![Macadamia Actuator Cracker]({{ "/assets/images/MacadamiaActuatorCracker.jpg" | relative_url }}){: .inline-image-l}
+
+The above Macadamia nut cracker was made with an IP65 Mini Linear Actuator, producing a force of approximately 751 Newtons with a stroke length of 1 inch, taking into account all the previous parameters such as size and strength needed to break the nut.
+
+Using the moments about the hinge and an arbitrary nut distance of 30 mm from the hinge, I calculated the distance of the actuator to be around 9 cm, or around 3.5 inches from the hinge.
+
+This design is much more usable than the previous one, as it is smaller and does not require any applied force from a user. All the force needed is generated from the linear actuator, allowing for people of all strengths to utilize it.
