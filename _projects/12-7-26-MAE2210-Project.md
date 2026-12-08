@@ -6,15 +6,15 @@ technologies: [None]
 image: /assets/images/MacadamiaCracker.jpg
 ---
 
-The objective of this problem was to modify an existing refrigerant system which used refrigerant R-134a to use R-1234yf instead. The new system must have the same cooling capacity and the same evaporator and condenser saturation temperatures as the original.
+The objective of this problem was to modify an existing refrigerant system which used refrigerant R-134a to use R-1234yf instead. The new system is required to have the same cooling capacity and the same evaporator and condenser saturation temperatures as the original.
 
 The original cooling capacity of the system was 6.50 kW, and the saturation temperatures for the evaporator and condenser were 5 C and 50 C respectively.
 
 I began by calculating the new saturation pressures at the same temperatures, which would define the operating pressures for the evaporator and condenser:
 
-$5^\circ\text{C}: P_{sat}=3.73\ bar$
+$5^\circ\text{C}: P_1 = P_{sat}(5)=3.73\ bar$
 
-$50^\circ\text{C}: P_{sat}=13.02\ bar$
+$50^\circ\text{C}: P_2 = P_{sat}(50)=13.02\ bar$
 
 $r_p=\frac{P_2}{P_1}=\frac{13.02}{3.73}=3.491$
 
@@ -30,7 +30,21 @@ Below is a a complete R-1234yf state table for the various states in the refrige
 | 3 | 13.02 | 50 | 0 | 269.85 | - | - |
 | 4 | 3.73 | 5 | 0.3959 | 269.85 | - | - |
 
-The above Macadamia nut cracker was made with an IP65 Mini Linear Actuator, producing a force of approximately 751 Newtons with a stroke length of 1 inch, taking into account all the previous parameters such as size and strength needed to break the nut.
+
+The following was done to find the R-1234yf mass-flow, compressor-power, COP, condenser-heat-rejection, and compressor-inlet-volume-flow:
+
+$q_e = h_1 - h_4 = 366.52-269.85 = 96.67\ \frac{kJ}{kg}$
+
+$\dot{m} = \frac{\dot{Q_e}}{q_e} = \frac{6.5 kW}{96.67 kJ/kg} = 0.0674\ \frac{kg}{s}$
+
+$\dot{W_C} = \dot{m} (h_2 - h_1) = 0.0674(395.95-366.52) = 1.979\  kW$
+
+$\text{COP_R} = \frac{\dot{Q_e}}{\dot{W_C}} = \frac{6.5 kW}{1.979 kW} = 3.285$
+
+$\dot{Q_C} = \dot{Q_e} + \dot{W_C} = 6.5 kW + 1.979 kW = 8.479 kW$
+
+$\dot{V_1} = \dot{m}v_1 = (0.0674\ \frac{kg}{s})(0.0482\ \frac{m^3}{kg})(3600\ \frac{s}{h}) = 11.695\ \frac{m^3}{h}$
+
 
 Using the moments about the hinge and an arbitrary nut distance of 30 mm from the hinge, I calculated the distance of the actuator to be around 9 cm, or around 3.5 inches from the hinge.
 
