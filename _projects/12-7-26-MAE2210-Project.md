@@ -12,13 +12,23 @@ The original cooling capacity of the system was 6.50 kW, and the saturation temp
 
 I began by calculating the new saturation pressures at the same temperatures, which would define the operating pressures for the evaporator and condenser:
 
-$5^\circ\text{C}: P_{sat}=3.73 bar$
-$50^\circ\text{C}: P_{sat}=13.02 bar$
+$5^\circ\text{C}: P_{sat}=3.73\ bar$
+
+$50^\circ\text{C}: P_{sat}=13.02\ bar$
+
 $r_p=\frac{P_2}{P_1}=\frac{13.02}{3.73}=3.491$
 
-Based on these dimensions, I stated that the nutcracker would be a bit long for daily use, as it is in total over 8 inches long. The arms of the nutcracker would be around 2 inches apart based on my design, so it is possible for someone to use this with just one hand, but two might be necessary for people with a weaker grip. A different system with more mechanical advantage would be optimal for daily use.
+Above are the new operating pressures for the evaporator and condenser, as well as the pressure ratio r.
 
-![Macadamia Actuator Cracker]({{ "/assets/images/MacadamiaActuatorCracker.jpg" | relative_url }}){: .inline-image-l}
+Below is a a complete R-1234yf state table for the various states in the refrigerating process:
+
+| State | P (bar) | T (Celsius) | State or Quality (x) | h (kJ/kg) | v (m^3/kg) | s (kJ/kg K) |
+|---|---|---|---|---|---|---|
+| 1 | 3.73 | 5 | 1 | 366.52 | 0.0482 | 1.5987 |
+| 2s | 13.02 | 50 | 0.9722 | 388.59 | - | 1.5987 |
+| 2 | 13.02 | 50 | superheated | 395.95 | - | - |
+| 3 | 13.02 | 50 | 0 | 269.85 | - | - |
+| 4 | 3.73 | 5 | 0.3959 | 269.85 | - | - |
 
 The above Macadamia nut cracker was made with an IP65 Mini Linear Actuator, producing a force of approximately 751 Newtons with a stroke length of 1 inch, taking into account all the previous parameters such as size and strength needed to break the nut.
 
